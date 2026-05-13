@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Washington Dental — Dr. Mauricio Tovar, DDS | Houston, TX</title>
+<meta name="description" content="A neighborhood dental practice on Washington Avenue in Houston. Bilingual, preventative-first care from Dr. Mauricio Tovar — serving the community since 1998.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream:        #F6F1E8;
+    --cream-deep:   #EFE7D7;
+    --paper:        #FBF8F2;
+    --ink:          #1C1B17;
+    --ink-soft:     #3A372F;
+    --muted:        #7A746A;
+    --hairline:     #E2D8C4;
+    --hairline-deep:#C8BCA3;
+    --sage:         #2E5347;
+    --sage-deep:    #1F3D33;
+    --sage-soft:    #BDCDC1;
+    --copper:       #B36A3E;
+    --gold:         #B89556;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', -apple-system, system-ui, sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    font-weight: 400;
+    line-height: 1.6;
+    font-size: 17px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  /* Typography */
+  .display, h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 400; letter-spacing: -0.02em; line-height: 1.05; }
+  h1 { font-size: clamp(3rem, 7.5vw, 6.8rem); font-variation-settings: 'opsz' 144; }
+  h2 { font-size: clamp(2.2rem, 4.5vw, 3.6rem); font-variation-settings: 'opsz' 96; }
+  h3 { font-size: clamp(1.3rem, 2vw, 1.6rem); line-height: 1.2; font-weight: 500; font-variation-settings: 'opsz' 48; }
+  .eyebrow {
+    font-family: 'Inter', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--copper);
+  }
+  .lede { font-size: clamp(1.15rem, 1.5vw, 1.32rem); line-height: 1.5; color: var(--ink-soft); font-weight: 300; max-width: 60ch; }
+  em.italic { font-family: 'Fraunces', serif; font-style: italic; font-weight: 400; }
+
+  /* Container */
+  .wrap { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+  @media (max-width: 640px) { .wrap { padding: 0 22px; } }
+
+  /* ---------- NAV ---------- */
+  .nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(246,241,232,0.92);
+    backdrop-filter: saturate(160%) blur(14px);
+    -webkit-backdrop-filter: saturate(160%) blur(14px);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s ease;
+  }
+  .nav.scrolled { border-bottom-color: var(--hairline); }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px 32px;
+    max-width: 1280px; margin: 0 auto;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+  .brand-mark {
+    width: 38px; height: 38px; border-radius: 50%;
+    background: var(--sage); color: var(--cream);
+    display: grid; place-items: center;
+    font-family: 'Fraunces', serif; font-size: 20px; font-weight: 500;
+    letter-spacing: 0;
+  }
+  .brand-text { font-family: 'Fraunces', serif; font-size: 19px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.05; }
+  .brand-text small { display: block; font-family: 'Inter', sans-serif; font-size: 10.5px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-top: 2px; }
+  .nav-links { display: flex; gap: 36px; align-items: center; }
+  .nav-links a {
+    color: var(--ink-soft); text-decoration: none;
+    font-size: 14.5px; font-weight: 500;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--sage); }
+  .lang-switch { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
+  .lang-switch a { color: var(--ink); font-weight: 500; text-decoration: none; }
+  .lang-switch a.active { color: var(--sage); }
+  .lang-switch span { color: var(--hairline-deep); }
+  .nav-cta {
+    background: var(--ink); color: var(--cream);
+    padding: 11px 22px; border-radius: 100px;
+    font-size: 14px; font-weight: 500; text-decoration: none;
+    transition: background 0.2s;
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .nav-cta:hover { background: var(--sage); color: var(--cream) !important; }
+  .nav-cta svg { width: 14px; height: 14px; }
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+  }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    padding: 80px 0 110px;
+    position: relative;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  @media (max-width: 980px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 50px; }
+    .hero { padding: 60px 0 80px; }
+  }
+  .hero-eyebrow {
+    display: flex; align-items: center; gap: 14px;
+    margin-bottom: 32px;
+  }
+  .hero-eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--copper); }
+  .hero-eyebrow .text {
+    font-family: 'Inter', sans-serif; text-transform: uppercase;
+    letter-spacing: 0.2em; font-size: 11.5px; font-weight: 600; color: var(--ink-soft);
+  }
+  .hero-eyebrow .divider {
+    width: 30px; height: 1px; background: var(--hairline-deep);
+  }
+  .hero h1 .em { font-style: italic; color: var(--sage); font-weight: 400; }
+  .hero .sub {
+    margin-top: 36px; max-width: 50ch;
+    font-size: 1.18rem; color: var(--ink-soft);
+    line-height: 1.55; font-weight: 300;
+  }
+  .hero-ctas {
+    margin-top: 44px;
+    display: flex; gap: 16px; align-items: center; flex-wrap: wrap;
+  }
+  .btn-primary {
+    background: var(--sage); color: var(--cream);
+    padding: 18px 32px; border-radius: 100px;
+    font-size: 15px; font-weight: 500; text-decoration: none;
+    transition: all 0.2s;
+    display: inline-flex; align-items: center; gap: 10px;
+    border: 1px solid var(--sage);
+  }
+  .btn-primary:hover { background: var(--sage-deep); border-color: var(--sage-deep); transform: translateY(-1px); }
+  .btn-secondary {
+    background: transparent; color: var(--ink);
+    padding: 17px 30px; border-radius: 100px;
+    font-size: 15px; font-weight: 500; text-decoration: none;
+    transition: all 0.2s;
+    display: inline-flex; align-items: center; gap: 10px;
+    border: 1px solid var(--hairline-deep);
+  }
+  .btn-secondary:hover { background: var(--cream-deep); border-color: var(--ink); }
+
+  .hero-meta {
+    margin-top: 56px;
+    display: flex; gap: 48px; flex-wrap: wrap;
+    padding-top: 32px;
+    border-top: 1px solid var(--hairline);
+  }
+  .hero-meta .stat .num {
+    font-family: 'Fraunces', serif; font-size: 2.2rem; font-weight: 400;
+    letter-spacing: -0.02em; line-height: 1; color: var(--ink);
+  }
+  .hero-meta .stat .num .plus { font-size: 1.4rem; color: var(--copper); vertical-align: super; margin-left: 2px; }
+  .hero-meta .stat .label {
+    margin-top: 8px; font-size: 12.5px; color: var(--muted);
+    text-transform: uppercase; letter-spacing: 0.15em; font-weight: 500;
+  }
+
+  /* Hero image */
+  .hero-image {
+    position: relative;
+    aspect-ratio: 4/5;
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--cream-deep);
+  }
+  .hero-image img {
+    width: 100%; height: 100%; object-fit: cover;
+    display: block;
+  }
+  .hero-image .card {
+    position: absolute; bottom: 24px; left: 24px; right: 24px;
+    background: var(--paper);
+    border-radius: 4px;
+    padding: 22px 26px;
+    border: 1px solid var(--hairline);
+    display: flex; align-items: center; gap: 18px;
+    box-shadow: 0 30px 60px -25px rgba(28, 27, 23, 0.18);
+  }
+  .hero-image .card .icon {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: var(--sage-soft); display: grid; place-items: center;
+    flex-shrink: 0;
+  }
+  .hero-image .card .icon svg { width: 22px; height: 22px; color: var(--sage-deep); }
+  .hero-image .card .text { line-height: 1.3; }
+  .hero-image .card .title { font-family: 'Fraunces', serif; font-weight: 500; font-size: 17px; color: var(--ink); }
+  .hero-image .card .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+
+  /* Marquee / address ribbon */
+  .ribbon {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 18px 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .ribbon-track {
+    display: inline-flex; gap: 64px; align-items: center;
+    animation: scroll 38s linear infinite;
+    font-family: 'Fraunces', serif; font-size: 1.05rem;
+    font-style: italic; font-weight: 300;
+  }
+  .ribbon-track span { display: inline-flex; align-items: center; gap: 64px; }
+  .ribbon-track .dot { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--copper); }
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  /* ---------- SECTION CHROME ---------- */
+  section { padding: 110px 0; position: relative; }
+  @media (max-width: 768px) { section { padding: 70px 0; } }
+  .section-head { margin-bottom: 70px; max-width: 760px; }
+  .section-head .eyebrow-line {
+    display: flex; align-items: center; gap: 14px; margin-bottom: 28px;
+  }
+  .section-head .eyebrow-line .line { width: 36px; height: 1px; background: var(--copper); }
+
+  /* ---------- MISSION ---------- */
+  .mission {
+    background: var(--paper);
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .mission-grid {
+    display: grid; grid-template-columns: 1fr 1.2fr; gap: 100px; align-items: start;
+  }
+  @media (max-width: 900px) { .mission-grid { grid-template-columns: 1fr; gap: 50px; } }
+  .mission blockquote {
+    font-family: 'Fraunces', serif; font-style: italic; font-weight: 300;
+    font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+    line-height: 1.35;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+  .mission blockquote::before {
+    content: '“'; font-size: 4rem; color: var(--copper);
+    line-height: 0; vertical-align: -0.3em; margin-right: 4px;
+  }
+  .mission .pillars {
+    display: grid; grid-template-columns: 1fr; gap: 40px;
+  }
+  .pillar { display: flex; gap: 22px; align-items: flex-start; }
+  .pillar .num {
+    font-family: 'Fraunces', serif; font-style: italic;
+    font-size: 28px; color: var(--copper); font-weight: 400;
+    flex-shrink: 0; line-height: 1; padding-top: 6px;
+  }
+  .pillar .body h3 { margin-bottom: 8px; color: var(--ink); }
+  .pillar .body p { color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; }
+
+  /* ---------- SERVICES ---------- */
+  .services-head {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+    align-items: end; margin-bottom: 60px;
+  }
+  @media (max-width: 900px) { .services-head { grid-template-columns: 1fr; gap: 32px; } }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    border: 1px solid var(--hairline);
+    background: var(--hairline);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  @media (max-width: 900px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .services-grid { grid-template-columns: 1fr; } }
+  .service {
+    background: var(--paper);
+    padding: 38px 32px;
+    display: flex; flex-direction: column; gap: 14px;
+    transition: background 0.25s;
+    position: relative;
+  }
+  .service:hover { background: var(--cream); }
+  .service .icon-box {
+    width: 44px; height: 44px;
+    display: grid; place-items: center;
+    color: var(--sage);
+    margin-bottom: 6px;
+  }
+  .service .icon-box svg { width: 28px; height: 28px; }
+  .service h3 { font-size: 1.22rem; font-weight: 500; color: var(--ink); margin-bottom: 4px; }
+  .service p { color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+  .service .num-tag {
+    position: absolute; top: 28px; right: 32px;
+    font-family: 'Fraunces', serif; font-style: italic; font-size: 14px;
+    color: var(--hairline-deep);
+  }
+
+  /* ---------- ABOUT THE DOCTOR ---------- */
+  .doctor {
+    background: var(--cream-deep);
+  }
+  .doctor-grid {
+    display: grid; grid-template-columns: 1fr 1.3fr; gap: 80px; align-items: center;
+  }
+  @media (max-width: 980px) { .doctor-grid { grid-template-columns: 1fr; gap: 50px; } }
+  .doctor-photo {
+    position: relative;
+    aspect-ratio: 4/5;
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--cream);
+  }
+  .doctor-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .doctor-photo .frame-tag {
+    position: absolute; bottom: 0; left: 0;
+    background: var(--ink); color: var(--cream);
+    padding: 14px 22px;
+    font-family: 'Fraunces', serif; font-style: italic;
+    font-size: 17px; letter-spacing: 0.01em;
+  }
+  .doctor-text .credentials {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 14px;
+    background: var(--paper);
+    border: 1px solid var(--hairline-deep);
+    border-radius: 100px;
+    font-size: 11.5px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--ink-soft); font-weight: 500;
+    margin-bottom: 28px;
+  }
+  .doctor-text h2 .em { font-style: italic; color: var(--sage); }
+  .doctor-text .bio { margin-top: 32px; font-size: 1.05rem; color: var(--ink-soft); line-height: 1.7; font-weight: 300; }
+  .doctor-text .bio p + p { margin-top: 22px; }
+  .doctor-text .affiliations {
+    margin-top: 44px;
+    padding-top: 32px;
+    border-top: 1px solid var(--hairline-deep);
+  }
+  .doctor-text .affiliations .label {
+    font-size: 11.5px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--muted); font-weight: 500; margin-bottom: 18px;
+  }
+  .doctor-text .affiliations ul {
+    list-style: none; display: flex; flex-wrap: wrap; gap: 10px 12px;
+  }
+  .doctor-text .affiliations li {
+    background: var(--paper);
+    border: 1px solid var(--hairline);
+    border-radius: 100px;
+    padding: 8px 16px;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+  }
+
+  /* ---------- FIRST VISIT ---------- */
+  .visit-grid {
+    display: grid; grid-template-columns: 1fr 1.4fr; gap: 100px; align-items: start;
+  }
+  @media (max-width: 900px) { .visit-grid { grid-template-columns: 1fr; gap: 50px; } }
+  .visit-image {
+    position: sticky; top: 120px;
+    aspect-ratio: 4/5;
+    border-radius: 6px;
+    overflow: hidden;
+    background: var(--cream-deep);
+  }
+  .visit-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .steps { display: flex; flex-direction: column; }
+  .step {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 32px;
+    padding: 32px 0;
+    border-bottom: 1px solid var(--hairline);
+    align-items: start;
+  }
+  .step:last-child { border-bottom: none; }
+  .step .num {
+    font-family: 'Fraunces', serif; font-size: 2.6rem; font-weight: 300;
+    color: var(--copper); letter-spacing: -0.04em; line-height: 1;
+    font-variation-settings: 'opsz' 96;
+  }
+  .step .body h3 { margin-bottom: 10px; color: var(--ink); font-weight: 500; }
+  .step .body p { color: var(--ink-soft); font-size: 15.5px; line-height: 1.6; }
+
+  /* ---------- EXPERIENCE / FEATURES ---------- */
+  .experience {
+    background: var(--sage-deep);
+    color: var(--cream);
+  }
+  .experience .eyebrow { color: var(--gold); }
+  .experience h2 { color: var(--cream); }
+  .experience h2 .em { font-style: italic; color: var(--sage-soft); }
+  .experience .lede { color: rgba(246,241,232,0.85); }
+  .features {
+    margin-top: 70px;
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+  @media (max-width: 900px) { .features { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 540px) { .features { grid-template-columns: 1fr; } }
+  .feature {
+    background: rgba(246,241,232,0.04);
+    border: 1px solid rgba(246,241,232,0.12);
+    padding: 30px 26px;
+    border-radius: 6px;
+    transition: background 0.25s;
+  }
+  .feature:hover { background: rgba(246,241,232,0.08); }
+  .feature .icon {
+    width: 48px; height: 48px; border-radius: 50%;
+    background: rgba(189,205,193,0.15);
+    display: grid; place-items: center;
+    color: var(--sage-soft);
+    margin-bottom: 22px;
+  }
+  .feature .icon svg { width: 24px; height: 24px; }
+  .feature h3 { color: var(--cream); margin-bottom: 10px; font-weight: 500; font-size: 1.15rem; }
+  .feature p { color: rgba(246,241,232,0.7); font-size: 14.5px; line-height: 1.55; }
+
+  /* ---------- TESTIMONIALS ---------- */
+  .testimonials .reviews {
+    margin-top: 70px;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+  @media (max-width: 900px) { .testimonials .reviews { grid-template-columns: 1fr; } }
+  .review {
+    background: var(--paper);
+    border: 1px solid var(--hairline);
+    border-radius: 6px;
+    padding: 38px 34px;
+    position: relative;
+  }
+  .review .stars { color: var(--gold); font-size: 16px; letter-spacing: 2px; margin-bottom: 22px; }
+  .review .quote {
+    font-family: 'Fraunces', serif; font-weight: 300;
+    font-size: 1.18rem; line-height: 1.5; color: var(--ink);
+    letter-spacing: -0.005em;
+  }
+  .review .author { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--hairline); display: flex; align-items: center; gap: 14px; }
+  .review .author .avatar {
+    width: 42px; height: 42px; border-radius: 50%;
+    background: var(--sage-soft); color: var(--sage-deep);
+    display: grid; place-items: center;
+    font-family: 'Fraunces', serif; font-weight: 500; font-size: 16px;
+  }
+  .review .author .name { font-weight: 500; font-size: 14.5px; color: var(--ink); }
+  .review .author .meta { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+
+  /* ---------- INSURANCE ---------- */
+  .insurance {
+    background: var(--paper);
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+    padding: 80px 0;
+  }
+  .insurance-grid {
+    display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: center;
+  }
+  @media (max-width: 900px) { .insurance-grid { grid-template-columns: 1fr; gap: 40px; } }
+  .insurance h2 { font-size: clamp(1.7rem, 2.6vw, 2.3rem); }
+  .insurance .payment-options {
+    display: flex; flex-wrap: wrap; gap: 12px;
+  }
+  .insurance .payment-options .opt {
+    padding: 14px 24px;
+    background: var(--cream);
+    border: 1px solid var(--hairline-deep);
+    border-radius: 100px;
+    font-size: 14px; font-weight: 500; color: var(--ink-soft);
+    display: inline-flex; align-items: center; gap: 10px;
+  }
+  .insurance .payment-options .opt::before {
+    content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--sage);
+  }
+
+  /* ---------- CONTACT / VISIT ---------- */
+  .visit-us {
+    background: var(--ink);
+    color: var(--cream);
+  }
+  .visit-us .eyebrow { color: var(--gold); }
+  .visit-us h2 { color: var(--cream); }
+  .visit-us h2 .em { font-style: italic; color: var(--sage-soft); }
+  .contact-grid {
+    margin-top: 70px;
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 60px;
+  }
+  @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; gap: 40px; } }
+  .info-block {
+    border-top: 1px solid rgba(246,241,232,0.18);
+    padding: 28px 0;
+    display: grid; grid-template-columns: 140px 1fr; gap: 30px;
+    align-items: start;
+  }
+  .info-block:first-of-type { border-top: 1px solid rgba(246,241,232,0.4); }
+  .info-block .label {
+    font-size: 11.5px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--gold); font-weight: 500; padding-top: 4px;
+  }
+  .info-block .value {
+    font-family: 'Fraunces', serif; font-weight: 400;
+    font-size: 1.45rem; line-height: 1.35; color: var(--cream);
+    letter-spacing: -0.01em;
+  }
+  .info-block .value a { color: var(--cream); text-decoration: none; border-bottom: 1px solid rgba(246,241,232,0.3); transition: border-color 0.2s; }
+  .info-block .value a:hover { border-color: var(--cream); }
+  .info-block .value .sub { display: block; font-family: 'Inter', sans-serif; font-size: 14.5px; color: rgba(246,241,232,0.6); margin-top: 6px; font-weight: 400; }
+  .hours-row { display: flex; justify-content: space-between; padding: 7px 0; font-family: 'Inter', sans-serif; font-size: 15px; font-weight: 400; }
+  .hours-row.closed { color: rgba(246,241,232,0.45); }
+  .hours-row .day { color: rgba(246,241,232,0.85); }
+  .hours-row .time { color: var(--cream); letter-spacing: 0.01em; }
+
+  .map-card {
+    background: var(--cream);
+    color: var(--ink);
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .map-card .map-iframe {
+    aspect-ratio: 4/3;
+    background: var(--cream-deep);
+    position: relative;
+  }
+  .map-card .map-iframe iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .map-card .map-foot {
+    padding: 26px 28px 28px;
+    display: flex; flex-direction: column; gap: 18px;
+  }
+  .map-card .map-foot .title {
+    font-family: 'Fraunces', serif; font-weight: 500; font-size: 1.25rem; color: var(--ink);
+  }
+  .map-card .map-foot p { color: var(--ink-soft); font-size: 14.5px; line-height: 1.5; }
+  .map-card .map-cta {
+    display: inline-flex; align-items: center; gap: 8px;
+    color: var(--sage); font-weight: 500; font-size: 14.5px;
+    text-decoration: none; align-self: flex-start;
+  }
+  .map-card .map-cta:hover { color: var(--sage-deep); }
+
+  /* ---------- APPOINTMENT FORM ---------- */
+  .appointment {
+    background: var(--paper);
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+  }
+  .appt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 80px;
+    align-items: start;
+  }
+  @media (max-width: 980px) {
+    .appt-grid { grid-template-columns: 1fr; gap: 50px; }
+  }
+  .appt-info h2 .em { font-style: italic; color: var(--sage); }
+  .appt-info .lede { margin-top: 24px; }
+  .appt-info .reassure-list {
+    margin-top: 44px;
+    padding-top: 32px;
+    border-top: 1px solid var(--hairline);
+    display: flex; flex-direction: column; gap: 22px;
+  }
+  .appt-info .reassure-item {
+    display: flex; gap: 18px; align-items: flex-start;
+  }
+  .appt-info .reassure-item .check {
+    width: 28px; height: 28px; border-radius: 50%;
+    background: var(--sage-soft);
+    color: var(--sage-deep);
+    display: grid; place-items: center;
+    flex-shrink: 0;
+  }
+  .appt-info .reassure-item .check svg { width: 14px; height: 14px; }
+  .appt-info .reassure-item .text {
+    font-size: 15px; color: var(--ink-soft); line-height: 1.55;
+  }
+  .appt-info .reassure-item .text strong { color: var(--ink); font-weight: 600; }
+  .appt-info .call-instead {
+    margin-top: 36px;
+    padding: 22px 26px;
+    background: var(--cream);
+    border: 1px solid var(--hairline);
+    border-radius: 6px;
+    display: flex; align-items: center; gap: 18px;
+  }
+  .appt-info .call-instead .icon {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: var(--ink); color: var(--cream);
+    display: grid; place-items: center; flex-shrink: 0;
+  }
+  .appt-info .call-instead .icon svg { width: 18px; height: 18px; }
+  .appt-info .call-instead .body { line-height: 1.4; }
+  .appt-info .call-instead .label {
+    font-size: 11.5px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--muted); font-weight: 500;
+  }
+  .appt-info .call-instead .phone {
+    font-family: 'Fraunces', serif; font-size: 1.2rem; color: var(--ink);
+    text-decoration: none; font-weight: 500; margin-top: 2px; display: block;
+  }
+  .appt-info .call-instead .phone:hover { color: var(--sage); }
+
+  /* Form */
+  .appt-form-card {
+    background: var(--cream);
+    border: 1px solid var(--hairline);
+    border-radius: 6px;
+    padding: 48px;
+    box-shadow: 0 30px 60px -35px rgba(28, 27, 23, 0.15);
+  }
+  @media (max-width: 640px) { .appt-form-card { padding: 32px 26px; } }
+  .appt-form-card .form-title {
+    font-family: 'Fraunces', serif; font-size: 1.55rem;
+    font-weight: 500; color: var(--ink); letter-spacing: -0.01em;
+    line-height: 1.2;
+  }
+  .appt-form-card .form-sub {
+    margin-top: 10px; font-size: 14.5px; color: var(--muted); line-height: 1.55;
+  }
+  .appt-form {
+    margin-top: 36px;
+    display: grid; gap: 24px;
+  }
+  .form-row {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
+  }
+  @media (max-width: 560px) { .form-row { grid-template-columns: 1fr; } }
+  .field { display: flex; flex-direction: column; gap: 8px; position: relative; }
+  .field label {
+    font-size: 11.5px; letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--ink-soft); font-weight: 600;
+  }
+  .field label .req { color: var(--copper); margin-left: 3px; }
+  .field input,
+  .field select {
+    width: 100%;
+    padding: 14px 16px;
+    background: var(--paper);
+    border: 1px solid var(--hairline-deep);
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    color: var(--ink);
+    transition: border-color 0.2s, background 0.2s;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  .field input::placeholder { color: var(--muted); font-weight: 300; }
+  .field input:focus,
+  .field select:focus {
+    outline: none;
+    border-color: var(--sage);
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(46, 83, 71, 0.08);
+  }
+  .field select {
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%237A746A' stroke-width='2'><polyline points='6 9 12 15 18 9'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 18px center;
+    padding-right: 44px;
+    cursor: pointer;
+  }
+  .field input[type="date"] {
+    cursor: pointer;
+    color-scheme: light;
+  }
+  .field input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.55;
+    filter: invert(0.2) sepia(0.1);
+  }
+
+  .lang-pill-group {
+    display: flex; gap: 10px; flex-wrap: wrap;
+  }
+  .lang-pill {
+    flex: 1; min-width: 100px;
+    padding: 12px 16px;
+    background: var(--paper);
+    border: 1px solid var(--hairline-deep);
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+    font-size: 14px; font-weight: 500; color: var(--ink-soft);
+    transition: all 0.18s;
+  }
+  .lang-pill input { display: none; }
+  .lang-pill.selected,
+  .lang-pill:has(input:checked) {
+    background: var(--sage);
+    color: var(--cream);
+    border-color: var(--sage);
+  }
+  .lang-pill:hover:not(.selected) { background: #fff; border-color: var(--ink-soft); }
+
+  .form-submit {
+    margin-top: 8px;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; flex-wrap: wrap;
+  }
+  .form-submit .legal {
+    font-size: 12.5px; color: var(--muted); line-height: 1.45;
+    max-width: 32ch;
+  }
+  .form-submit button {
+    background: var(--sage); color: var(--cream);
+    padding: 17px 32px; border-radius: 100px;
+    font-size: 15px; font-weight: 500; cursor: pointer;
+    border: 1px solid var(--sage);
+    font-family: 'Inter', sans-serif;
+    transition: all 0.2s;
+    display: inline-flex; align-items: center; gap: 10px;
+  }
+  .form-submit button:hover { background: var(--sage-deep); border-color: var(--sage-deep); transform: translateY(-1px); }
+  .form-submit button svg { width: 14px; height: 14px; }
+
+  .success-msg {
+    display: none;
+    padding: 22px 26px;
+    background: var(--sage-soft);
+    border: 1px solid var(--sage);
+    border-radius: 4px;
+    color: var(--sage-deep);
+    font-size: 15px; line-height: 1.55;
+  }
+  .success-msg.show { display: block; }
+  .success-msg strong { font-weight: 600; }
+
+  /* ---------- BOOK CTA STRIP ---------- */
+  .cta-strip {
+    background: var(--cream);
+    border-top: 1px solid var(--hairline);
+    padding: 80px 0;
+  }
+  .cta-strip-inner {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 60px; align-items: center;
+  }
+  @media (max-width: 800px) { .cta-strip-inner { grid-template-columns: 1fr; gap: 30px; } }
+  .cta-strip h2 {
+    font-size: clamp(2rem, 4.5vw, 3.4rem);
+  }
+  .cta-strip h2 .em { font-style: italic; color: var(--sage); }
+  .cta-strip .sub { color: var(--ink-soft); margin-top: 18px; font-size: 1.05rem; max-width: 50ch; line-height: 1.55; }
+  .cta-buttons { display: flex; flex-direction: column; gap: 16px; align-items: stretch; }
+  @media (min-width: 800px) { .cta-buttons { align-items: flex-end; } }
+  .cta-buttons .btn-primary, .cta-buttons .btn-secondary { justify-content: center; min-width: 240px; }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    background: var(--ink);
+    color: rgba(246,241,232,0.65);
+    padding: 80px 0 36px;
+    border-top: 1px solid rgba(246,241,232,0.08);
+  }
+  .foot-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 60px;
+    border-bottom: 1px solid rgba(246,241,232,0.12);
+  }
+  @media (max-width: 900px) { .foot-grid { grid-template-columns: 1fr 1fr; gap: 36px; } }
+  @media (max-width: 540px) { .foot-grid { grid-template-columns: 1fr; gap: 30px; } }
+  .foot-brand .brand-text { color: var(--cream); }
+  .foot-brand .brand-text small { color: var(--gold); }
+  .foot-brand p { margin-top: 24px; line-height: 1.6; font-size: 14.5px; max-width: 38ch; }
+  .foot-col h4 {
+    font-family: 'Inter', sans-serif; text-transform: uppercase;
+    letter-spacing: 0.2em; font-size: 11.5px; font-weight: 600;
+    color: var(--gold); margin-bottom: 22px;
+  }
+  .foot-col ul { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+  .foot-col a, .foot-col li { color: rgba(246,241,232,0.7); font-size: 14.5px; text-decoration: none; transition: color 0.2s; }
+  .foot-col a:hover { color: var(--cream); }
+  .foot-bottom {
+    padding-top: 30px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 13px; flex-wrap: wrap; gap: 18px;
+  }
+  .foot-bottom .legal { display: flex; gap: 24px; }
+  .foot-bottom .legal a { color: rgba(246,241,232,0.55); text-decoration: none; }
+
+  /* misc */
+  .grain {
+    position: fixed; inset: 0; pointer-events: none; z-index: 1;
+    opacity: 0.035; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>");
+  }
+
+  .corner-mark {
+    position: absolute; top: 32px; left: 32px;
+    font-family: 'Fraunces', serif; font-style: italic; font-size: 13px;
+    color: var(--muted); letter-spacing: 0.04em;
+  }
+
+  /* Underline link */
+  .ul-link {
+    color: var(--ink); border-bottom: 1px solid var(--hairline-deep);
+    text-decoration: none; transition: border-color 0.2s; padding-bottom: 2px;
+  }
+  .ul-link:hover { border-color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="grain"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">W</span>
+      <span class="brand-text">
+        Washington Dental
+        <small>Houston · Est. 1998</small>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">Dr. Tovar</a>
+      <a href="#first-visit">First Visit</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#appointment">Book</a>
+      <a href="#visit">Visit Us</a>
+      <span class="lang-switch">
+        <a href="#" class="active">EN</a>
+        <span>·</span>
+        <a href="#">ES</a>
+      </span>
+    </div>
+    <a class="nav-cta" href="tel:7138020044">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      (713) 802-0044
+    </a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="dot"></span>
+          <span class="text">A Houston Neighborhood Practice</span>
+          <span class="divider"></span>
+          <span class="text" style="color: var(--muted);">Since 1998</span>
+        </div>
+        <h1>The dentist your <span class="em">neighbors</span> have trusted for twenty-seven years.</h1>
+        <p class="sub">Dr. Mauricio Tovar has been caring for families on Washington Avenue since opening Washington Dental in 1998. Preventative, personalized, bilingual care &mdash; delivered without the cold corporate edges.</p>
+        <div class="hero-ctas">
+          <a class="btn-primary" href="#appointment">
+            Book an appointment
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a class="btn-secondary" href="#services">Explore services</a>
+        </div>
+        <div class="hero-meta">
+          <div class="stat">
+            <div class="num">27<span class="plus">+</span></div>
+            <div class="label">Years caring for Houston</div>
+          </div>
+          <div class="stat">
+            <div class="num">2<span class="plus">×</span></div>
+            <div class="label">Bilingual · EN / ES</div>
+          </div>
+          <div class="stat">
+            <div class="num">15<span class="plus">+</span></div>
+            <div class="label">Services in-house</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://www.decorilla.com/online-decorating/wp-content/uploads/2018/09/dental-office-interior-design-joe-architects-Dentistry_at_Golden_Ridge_Golden-colorado.jpg" alt="Warm modern dental office interior with wood accents and natural light">
+        <div class="card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <div class="text">
+            <div class="title">Accepting new patients</div>
+            <div class="sub">PPO · CareCredit · Medicaid (children)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ADDRESS RIBBON ============ -->
+<div class="ribbon">
+  <div class="ribbon-track">
+    <span>2515 Washington Avenue, Houston <span class="dot"></span> Bilingual care — Atención en español <span class="dot"></span> (713) 802-0044 <span class="dot"></span> Tue – Sat appointments <span class="dot"></span> Painless · Preventative · Personal</span>
+    <span>2515 Washington Avenue, Houston <span class="dot"></span> Bilingual care — Atención en español <span class="dot"></span> (713) 802-0044 <span class="dot"></span> Tue – Sat appointments <span class="dot"></span> Painless · Preventative · Personal</span>
+  </div>
+</div>
+
+<!-- ============ MISSION ============ -->
+<section class="mission" id="mission">
+  <div class="wrap">
+    <div class="mission-grid">
+      <div>
+        <div class="eyebrow-line">
+          <span class="line" style="background:var(--copper)"></span>
+          <span class="eyebrow">Our practice</span>
+        </div>
+        <blockquote>
+          To serve our patients with <em class="italic">compassion, excellence, and value</em> — and to help them enjoy a lifetime of complete dental health.
+        </blockquote>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <span class="num">01</span>
+          <div class="body">
+            <h3>Preventative-first</h3>
+            <p>Caring for your teeth is far easier than fixing major problems. Regular cleanings, careful exams, and patient education are the foundation of every visit.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="num">02</span>
+          <div class="body">
+            <h3>Painless & positive</h3>
+            <p>A calm, comfortable atmosphere is non-negotiable. Modern techniques and a gentle hand mean even nervous patients leave at ease.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="num">03</span>
+          <div class="body">
+            <h3>Built for families</h3>
+            <p>From a child's first cleaning to a parent's implant — comprehensive care for every age, all under one roof on Washington Avenue.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services">
+  <div class="wrap">
+    <div class="services-head">
+      <div>
+        <div class="eyebrow-line">
+          <span class="line"></span>
+          <span class="eyebrow">Services</span>
+        </div>
+        <h2>Comprehensive care, <em class="italic" style="color:var(--sage)">all in one place.</em></h2>
+      </div>
+      <p class="lede">From routine cleanings to cosmetic work, implants, and TMJ therapy &mdash; the full range of general and specialty dentistry, delivered by a team that's been doing this together for decades.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service">
+        <span class="num-tag">01</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2C8 2 6 5 6 8c0 2 .5 4 1 6s1 5 2 6c.5.5 1 1 1.5 1s1-1 1.5-3c.5 2 1 3 1.5 3s1-.5 1.5-1c1-1 1.5-4 2-6s1-4 1-6c0-3-2-6-6-6Z"/></svg></div>
+        <h3>Cleanings & Preventative</h3>
+        <p>Routine cleanings, comprehensive exams, sealants, fluoride, and digital X-rays.</p>
+      </div>
+      <div class="service">
+        <span class="num-tag">02</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M9 12h6M12 9v6"/></svg></div>
+        <h3>Cosmetic Dentistry</h3>
+        <p>Veneers, Lumineers, bonding, and smile design tailored to your goals.</p>
+      </div>
+      <div class="service">
+        <span class="num-tag">03</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12c2-2 4-3 9-3s7 1 9 3M3 12c2 2 4 3 9 3s7-1 9-3M12 3v18"/></svg></div>
+        <h3>Crowns & Bridges</h3>
+        <p>Custom porcelain restorations to rebuild strength, function, and shape.</p>
+      </div>
+      <div class="service">
+        <span class="num-tag">04</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="3" width="6" height="14" rx="1"/><path d="M9 17v3M15 17v3M7 10h10"/></svg></div>
+        <h3>Dental Implants</h3>
+        <p>Permanent tooth replacement that looks, feels, and functions like natural teeth.</p>
+      </div>
+      <div class="service">
+        <span class="num-tag">05</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12c0-4 3-7 7-7s7 3 7 7-3 7-7 7-7-3-7-7Z"/><path d="M8 12c1.5-1 6-1 8 0"/></svg></div>
+        <h3>Dentures</h3>
+        <p>Full and partial dentures crafted for comfort, fit, and natural appearance.</p>
+      </div>
+      <div class="service">
+        <span class="num-tag">06</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v6M9 5l3-3 3 3M5 12a7 7 0 1 0 14 0"/></svg></div>
+        <h3>Whitening</h3>
+        <p>Professional in-office whitening and take-home options for a brighter smile.</p>
+      </div>
+      <div class="service">
+        <span class="num-tag">07</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3c-3 0-6 3-6 7 0 5 4 11 6 11s6-6 6-11c0-4-3-7-6-7Z"/><circle cx="12" cy="10" r="1.5" fill="currentColor"/></svg></div>
+        <h3>Root Canals</h3>
+        <p>Modern endodontic therapy — painless, precise, and toothsaving.</p>
+      </div>
+      <div class="service">
+        <span class="num-tag">08</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M4 12c2-3 6-5 8-5s6 2 8 5M4 12c2 3 6 5 8 5s6-2 8-5"/></svg></div>
+        <h3>Periodontal Therapy</h3>
+        <p>Laser gum therapy and deep cleanings to treat and prevent gum disease.</p>
+      </div>
+      <div class="service">
+        <span class="num-tag">09</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12c0-5 4-9 9-9s9 4 9 9c0 2-1 3-2 4l-1 1-1 2h-10l-1-2-1-1c-1-1-2-2-2-4Z"/><path d="M9 17v3M15 17v3"/></svg></div>
+        <h3>TMJ & Night Guards</h3>
+        <p>Custom-fit appliances to relieve grinding, clenching, and jaw pain.</p>
+      </div>
+      <div class="service">
+        <span class="num-tag">10</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 6c0 2-2 3-2 3M5 18c2-4 6-4 7-4s5 0 7 4"/><circle cx="12" cy="4" r="2"/></svg></div>
+        <h3>Pediatric Dentistry</h3>
+        <p>Gentle, friendly visits for the youngest members of your family.</p>
+      </div>
+      <div class="service">
+        <span class="num-tag">11</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 18c2-2 5-2 6-2s4 0 6 2M3 18c2 2 5 2 6 2s4 0 6-2"/><path d="M3 12c2-2 5-2 6-2s4 0 6 2M3 12c2 2 5 2 6 2s4 0 6-2"/></svg></div>
+        <h3>Sleep Apnea</h3>
+        <p>Oral appliance therapy for snoring and obstructive sleep apnea.</p>
+      </div>
+      <div class="service">
+        <span class="num-tag">12</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
+        <h3>Extractions</h3>
+        <p>Surgical and routine tooth extractions when treatment isn't an option.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT DR. TOVAR ============ -->
+<section class="doctor" id="about">
+  <div class="wrap">
+    <div class="doctor-grid">
+      <div class="doctor-photo">
+        <img src="https://images.pexels.com/photos/14052564/pexels-photo-14052564.jpeg" alt="Dentist consulting with a patient in a warm, modern clinic setting">
+        <div class="frame-tag">Dr. Mauricio Tovar, D.D.S.</div>
+      </div>
+      <div class="doctor-text">
+        <div class="eyebrow-line">
+          <span class="line"></span>
+          <span class="eyebrow">Meet the doctor</span>
+        </div>
+        <h2>A dentist who <em class="em">listens</em> — first, and always.</h2>
+        <span class="credentials" style="margin-top: 28px;">D.D.S. · Baylor College of Dentistry · 1992</span>
+        <div class="bio">
+          <p>Dr. Tovar is a native of Bogotá, Colombia. His family moved to Houston in 1970 — the city has been home ever since. He graduated from Strake Jesuit College Preparatory, earned an undergraduate degree in Psychology at the University of Texas at Austin, and received his doctorate from Baylor College of Dentistry in 1992.</p>
+          <p>In 1998 he opened the doors of Washington Dental on Washington Avenue. Twenty-seven years later, he still runs it the same way: as a neighborhood practice that treats every patient with dignity, integrity, and the kind of unhurried attention that's hard to find anymore.</p>
+          <p>Fully bilingual in English and Spanish, Dr. Tovar has built deep ties to the Houston community — many of his patients have been with him since the practice opened.</p>
+        </div>
+        <div class="affiliations">
+          <div class="label">Memberships & affiliations</div>
+          <ul>
+            <li>American Dental Association</li>
+            <li>Academy of General Dentistry</li>
+            <li>Texas Dental Association</li>
+            <li>Greater Houston Dental Society</li>
+            <li>BBB Accredited</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FIRST VISIT ============ -->
+<section id="first-visit">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-line">
+        <span class="line"></span>
+        <span class="eyebrow">What to expect</span>
+      </div>
+      <h2>Your first visit, <em class="italic" style="color:var(--sage)">step by step.</em></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-image">
+        <img src="https://www.dentec.co.nz/hs-fs/hubfs/Blog%20images/Dental%20Artistry%20reception%20and%20waiting%20area%202.jpg?width=800&height=600&name=Dental%20Artistry%20reception%20and%20waiting%20area%202.jpg" alt="Modern dental reception area with warm wood and soft light">
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num">01</span>
+          <div class="body">
+            <h3>History & conversation</h3>
+            <p>We review your dental and medical history, listen to your concerns, and learn what brought you in. Nothing happens before we understand you.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num">02</span>
+          <div class="body">
+            <h3>Digital X-rays & records</h3>
+            <p>Modern, low-dose digital imaging captures a complete picture of your teeth, bite, and jaw — quickly and comfortably.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num">03</span>
+          <div class="body">
+            <h3>Thorough exam</h3>
+            <p>Dr. Tovar performs a careful exam of your teeth and gums, screening for early signs of decay, gingivitis, and other concerns.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num">04</span>
+          <div class="body">
+            <h3>Personalized plan</h3>
+            <p>We walk through findings together and build a treatment plan that fits your goals, your timeline, and your budget — no pressure, no surprises.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num">05</span>
+          <div class="body">
+            <h3>Professional cleaning</h3>
+            <p>A gentle, thorough cleaning and polish to leave you feeling fresh on your way out the door.</p>
+          </div>
+        </div>
+        <div class="step">
+          <span class="num">06</span>
+          <div class="body">
+            <h3>Schedule what's next</h3>
+            <p>Whether that's a six-month checkup or follow-up treatment, we set you up before you leave — and send a reminder when the time comes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-line">
+        <span class="line" style="background: var(--gold);"></span>
+        <span class="eyebrow">The practice experience</span>
+      </div>
+      <h2>Why patients <em class="em">stay</em> for decades.</h2>
+      <p class="lede" style="margin-top:24px;">Washington Dental isn't a clinic chain. It's one doctor, a small team, and the same chair you'll sit in next year — and the year after that.</p>
+    </div>
+    <div class="features">
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Bilingual care</h3>
+        <p>Full appointments in English or Spanish — clarity in your own language, every step.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Modern technology</h3>
+        <p>Digital X-rays, laser periodontal therapy, and intraoral imaging — modern tools, classic bedside manner.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+        <h3>Painless philosophy</h3>
+        <p>Gentle technique, modern anesthesia, and a calm chairside manner. Even nervous patients leave at ease.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <h3>Honest scheduling</h3>
+        <p>No upselling, no surprise add-ons. We tell you what you need — and what can wait.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section id="reviews" class="testimonials">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow-line">
+        <span class="line"></span>
+        <span class="eyebrow">From our patients</span>
+      </div>
+      <h2>Words from <em class="italic" style="color:var(--sage)">Washington Avenue.</em></h2>
+    </div>
+    <div class="reviews">
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <div class="quote">"I've been a patient of Dr. Tovar's for over fifteen years. He's the only dentist I trust with my family — gentle, thorough, and he actually remembers your name."</div>
+        <div class="author">
+          <div class="avatar">M</div>
+          <div>
+            <div class="name">Maria H.</div>
+            <div class="meta">Patient since 2010</div>
+          </div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <div class="quote">"Finally a dentist who explains everything in plain language. My implant looks and feels just like a real tooth. I drove past three closer offices to come here."</div>
+        <div class="author">
+          <div class="avatar">J</div>
+          <div>
+            <div class="name">James W.</div>
+            <div class="meta">Verified Google review</div>
+          </div>
+        </div>
+      </div>
+      <div class="review">
+        <div class="stars">★★★★★</div>
+        <div class="quote">"Mi familia entera viene aquí. El Dr. Tovar es amable, profesional, y siempre nos explica todo con paciencia. Realmente se siente como una clínica de la comunidad."</div>
+        <div class="author">
+          <div class="avatar">A</div>
+          <div>
+            <div class="name">Ana R.</div>
+            <div class="meta">Patient since 2017</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSURANCE ============ -->
+<section class="insurance">
+  <div class="wrap">
+    <div class="insurance-grid">
+      <div>
+        <div class="eyebrow-line">
+          <span class="line"></span>
+          <span class="eyebrow">Payment & insurance</span>
+        </div>
+        <h2>Flexible options for every <em class="italic" style="color:var(--sage)">budget.</em></h2>
+        <p class="lede" style="margin-top: 20px;">We work with most dental PPO plans, offer financing through CareCredit, and accept Medicaid for children. Our front desk will run your benefits before your visit — no guessing.</p>
+      </div>
+      <div class="payment-options">
+        <div class="opt">Dental PPO Plans</div>
+        <div class="opt">CareCredit Financing</div>
+        <div class="opt">Medicaid (Children)</div>
+        <div class="opt">Major Credit Cards</div>
+        <div class="opt">HSA / FSA</div>
+        <div class="opt">Cash</div>
+        <div class="opt">Payment Plans</div>
+        <div class="opt">In-house Pricing</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPOINTMENT FORM ============ -->
+<section class="appointment" id="appointment">
+  <div class="wrap">
+    <div class="appt-grid">
+      <div class="appt-info">
+        <div class="eyebrow-line">
+          <span class="line"></span>
+          <span class="eyebrow">Request an appointment</span>
+        </div>
+        <h2>Tell us when works, <em class="em">we'll do the rest.</em></h2>
+        <p class="lede">Fill in a few details and we'll call you back to confirm. Most requests are answered within one business day &mdash; usually much sooner.</p>
+
+        <div class="reassure-list">
+          <div class="reassure-item">
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <div class="text"><strong>Same-day callback</strong> from a real person at the front desk &mdash; not an automated system.</div>
+          </div>
+          <div class="reassure-item">
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <div class="text"><strong>We'll verify your insurance</strong> before you arrive, so there are no billing surprises at checkout.</div>
+          </div>
+          <div class="reassure-item">
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <div class="text"><strong>English o español</strong> &mdash; let us know your preference and we'll match you with the right team member.</div>
+          </div>
+        </div>
+
+        <div class="call-instead">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="body">
+            <div class="label">Prefer to call?</div>
+            <a class="phone" href="tel:7138020044">(713) 802&#8209;0044</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="appt-form-card">
+        <div class="form-title">New & returning patients welcome.</div>
+        <p class="form-sub">All fields with <span style="color:var(--copper)">*</span> are required. We'll reach out to confirm your appointment time.</p>
+
+        <form class="appt-form" id="appointmentForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name <span class="req">*</span></label>
+              <input type="text" id="name" name="name" placeholder="First & last" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="phone">Phone number <span class="req">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="(713) 555-0123" required autocomplete="tel" pattern="[0-9\(\)\-\.\s\+]{7,}">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="date">Preferred date <span class="req">*</span></label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="field">
+              <label for="service">Service needed <span class="req">*</span></label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service&hellip;</option>
+                <optgroup label="Preventative">
+                  <option value="cleaning">Cleaning & Checkup</option>
+                  <option value="pediatric">Pediatric Visit</option>
+                  <option value="periodontal">Periodontal / Deep Cleaning</option>
+                </optgroup>
+                <optgroup label="Restorative">
+                  <option value="filling">Filling</option>
+                  <option value="crown-bridge">Crown or Bridge</option>
+                  <option value="root-canal">Root Canal</option>
+                  <option value="implant">Dental Implant</option>
+                  <option value="denture">Dentures</option>
+                  <option value="extraction">Extraction</option>
+                </optgroup>
+                <optgroup label="Cosmetic">
+                  <option value="whitening">Whitening</option>
+                  <option value="veneers">Veneers / Lumineers</option>
+                  <option value="cosmetic">Cosmetic Consultation</option>
+                </optgroup>
+                <optgroup label="Specialty">
+                  <option value="tmj">TMJ / Night Guard</option>
+                  <option value="sleep-apnea">Sleep Apnea</option>
+                </optgroup>
+                <option value="not-sure">Not sure — recommend something</option>
+                <option value="emergency">Dental emergency</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Preferred language</label>
+            <div class="lang-pill-group" role="radiogroup">
+              <label class="lang-pill"><input type="radio" name="language" value="en" checked>English</label>
+              <label class="lang-pill"><input type="radio" name="language" value="es">Español</label>
+              <label class="lang-pill"><input type="radio" name="language" value="either">Either is fine</label>
+            </div>
+          </div>
+
+          <div class="success-msg" id="successMsg">
+            <strong>Thank you &mdash; we got it.</strong> A member of our team will reach out at the number you provided to confirm your appointment. Talk soon.
+          </div>
+
+          <div class="form-submit">
+            <p class="legal">By submitting, you agree to be contacted about your appointment. We never share your information.</p>
+            <button type="submit">
+              Request appointment
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT US ============ -->
+<section class="visit-us" id="visit">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom: 0;">
+      <div class="eyebrow-line">
+        <span class="line" style="background: var(--gold);"></span>
+        <span class="eyebrow">Visit the practice</span>
+      </div>
+      <h2>On Washington Avenue, <em class="em">since 1998.</em></h2>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="info-block">
+          <div class="label">Location</div>
+          <div class="value">
+            2515 Washington Avenue
+            <span class="sub">Houston, Texas 77007 · Fourth Ward</span>
+          </div>
+        </div>
+        <div class="info-block">
+          <div class="label">Phone</div>
+          <div class="value">
+            <a href="tel:7138020044">(713) 802&#8209;0044</a>
+            <span class="sub">English & español · We pick up</span>
+          </div>
+        </div>
+        <div class="info-block">
+          <div class="label">Hours</div>
+          <div class="value" style="font-family: 'Inter', sans-serif; font-size: 15px; line-height: 1.5; font-weight: 400; color: var(--cream);">
+            <div class="hours-row closed"><span class="day">Sunday</span><span class="time">Closed</span></div>
+            <div class="hours-row closed"><span class="day">Monday</span><span class="time">Closed</span></div>
+            <div class="hours-row"><span class="day">Tuesday</span><span class="time">10:00 am — 6:00 pm</span></div>
+            <div class="hours-row"><span class="day">Wednesday</span><span class="time">10:00 am — 6:00 pm</span></div>
+            <div class="hours-row"><span class="day">Thursday</span><span class="time">10:00 am — 6:00 pm</span></div>
+            <div class="hours-row"><span class="day">Friday</span><span class="time">10:00 am — 6:00 pm</span></div>
+            <div class="hours-row"><span class="day">Saturday</span><span class="time">9:00 am — 1:00 pm</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="map-card">
+        <div class="map-iframe">
+          <iframe
+            src="https://www.google.com/maps?q=2515%20Washington%20Avenue%20Houston%20TX%2077007&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+        <div class="map-foot">
+          <div class="title">Easy to find. Easy to park.</div>
+          <p>Just east of Sawyer Street, between downtown and the Heights. Patient parking on-site; street parking available along Washington Avenue.</p>
+          <a class="map-cta" href="https://www.google.com/maps?q=2515+Washington+Avenue+Houston+TX+77007" target="_blank" rel="noopener noreferrer">
+            Get directions
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="cta-strip">
+  <div class="wrap">
+    <div class="cta-strip-inner">
+      <div>
+        <h2>Ready for a dentist who <em class="em">remembers your name?</em></h2>
+        <p class="sub">Call the office, request an appointment online, or just stop in. New patients welcome — bilingual, family-friendly, and accepting most insurance plans.</p>
+      </div>
+      <div class="cta-buttons">
+        <a class="btn-primary" href="tel:7138020044">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call (713) 802&#8209;0044
+        </a>
+        <a class="btn-secondary" href="#appointment">Request an appointment</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top" style="color:var(--cream);">
+          <span class="brand-mark">W</span>
+          <span class="brand-text" style="color:var(--cream)">Washington Dental<small>Houston · Est. 1998</small></span>
+        </a>
+        <p>A neighborhood dental practice on Washington Avenue, led by Dr. Mauricio Tovar since 1998. Bilingual, preventative-first care for every member of your family.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Practice</h4>
+        <ul>
+          <li><a href="#about">About Dr. Tovar</a></li>
+          <li><a href="#services">All services</a></li>
+          <li><a href="#first-visit">First visit</a></li>
+          <li><a href="#reviews">Patient reviews</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Patients</h4>
+        <ul>
+          <li><a href="#">New patient forms</a></li>
+          <li><a href="#">Insurance & financing</a></li>
+          <li><a href="#appointment">Request appointment</a></li>
+          <li><a href="#">Patient portal</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>2515 Washington Ave</li>
+          <li>Houston, TX 77007</li>
+          <li><a href="tel:7138020044">(713) 802-0044</a></li>
+          <li><a href="#">Email the office</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 Washington Dental · Dr. Mauricio Tovar, D.D.S. · All rights reserved.</div>
+      <div class="legal">
+        <a href="#">Privacy</a>
+        <a href="#">HIPAA Notice</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Nav shadow on scroll
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 20) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  });
+
+  // Minimum bookable date: tomorrow
+  (function() {
+    const dateInput = document.getElementById('date');
+    if (!dateInput) return;
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+    const yyyy = tomorrow.getFullYear();
+    const mm = String(tomorrow.getMonth() + 1).padStart(2, '0');
+    const dd = String(tomorrow.getDate()).padStart(2, '0');
+    dateInput.min = `${yyyy}-${mm}-${dd}`;
+  })();
+
+  // Appointment form submit
+  (function() {
+    const form = document.getElementById('appointmentForm');
+    if (!form) return;
+    const success = document.getElementById('successMsg');
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      // Basic native validation
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      // Show success message and reset form
+      success.classList.add('show');
+      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      form.reset();
+      // Re-set date min after reset
+      const dateInput = document.getElementById('date');
+      if (dateInput) {
+        const tomorrow = new Date();
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        const yyyy = tomorrow.getFullYear();
+        const mm = String(tomorrow.getMonth() + 1).padStart(2, '0');
+        const dd = String(tomorrow.getDate()).padStart(2, '0');
+        dateInput.min = `${yyyy}-${mm}-${dd}`;
+      }
+      // Reset language to English default
+      const enRadio = document.querySelector('input[name="language"][value="en"]');
+      if (enRadio) enRadio.checked = true;
+    });
+  })();
+</script>
+</body>
+</html>
