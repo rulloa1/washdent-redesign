@@ -94,9 +94,10 @@
   }
   .nav-links a:hover { color: var(--sage); }
   .lang-switch { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
-  .lang-switch a { color: var(--ink); font-weight: 500; text-decoration: none; }
-  .lang-switch a.active { color: var(--sage); }
-  .lang-switch span { color: var(--hairline-deep); }
+  .lang-switch > * { color: var(--ink); font-weight: 500; }
+  .lang-switch .active { color: var(--sage); }
+  .lang-switch .unavailable { color: var(--muted); cursor: not-allowed; }
+  .lang-switch .divider { color: var(--hairline-deep); }
   .nav-cta {
     background: var(--ink); color: var(--cream);
     padding: 11px 22px; border-radius: 100px;
@@ -798,6 +799,7 @@
   .foot-col ul { list-style: none; display: flex; flex-direction: column; gap: 11px; }
   .foot-col a, .foot-col li { color: rgba(246,241,232,0.7); font-size: 14.5px; text-decoration: none; transition: color 0.2s; }
   .foot-col a:hover { color: var(--cream); }
+  .unavailable-link { color: rgba(246,241,232,0.48); cursor: not-allowed; }
   .foot-bottom {
     padding-top: 30px;
     display: flex; justify-content: space-between; align-items: center;
@@ -847,10 +849,10 @@
       <a href="#reviews">Reviews</a>
       <a href="#appointment">Book</a>
       <a href="#visit">Visit Us</a>
-      <span class="lang-switch">
-        <a href="#" class="active">EN</a>
-        <span>·</span>
-        <a href="#">ES</a>
+      <span class="lang-switch" aria-label="Language options">
+        <span class="active" aria-current="true">EN</span>
+        <span class="divider" aria-hidden="true">·</span>
+        <span class="unavailable" title="Spanish translation is not included in this concept">ES</span>
       </span>
     </div>
     <a class="nav-cta" href="tel:7138020044">
@@ -1297,7 +1299,7 @@
 
       <div class="appt-form-card">
         <div class="form-title">New & returning patients welcome.</div>
-        <p class="form-sub">All fields with <span style="color:var(--copper)">*</span> are required. We'll reach out to confirm your appointment time.</p>
+        <p class="form-sub"><strong>Design preview:</strong> this form does not transmit appointment requests or personal information. To schedule with Washington Dental, please call <a href="tel:7138020044">(713) 802&#8209;0044</a>.</p>
 
         <form class="appt-form" id="appointmentForm" novalidate>
           <div class="form-row">
@@ -1357,14 +1359,14 @@
             </div>
           </div>
 
-          <div class="success-msg" id="successMsg">
-            <strong>Thank you &mdash; we got it.</strong> A member of our team will reach out at the number you provided to confirm your appointment. Talk soon.
+          <div class="success-msg" id="successMsg" role="status">
+            <strong>This is a design preview.</strong> No appointment request or personal information was sent. To schedule with Washington Dental, please call <a href="tel:7138020044">(713) 802&#8209;0044</a>.
           </div>
 
           <div class="form-submit">
-            <p class="legal">By submitting, you agree to be contacted about your appointment. We never share your information.</p>
+            <p class="legal">This preview does not send information or create an appointment. Please do not enter private health information; call the office to schedule.</p>
             <button type="submit">
-              Request appointment
+              Preview request form
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
             </button>
           </div>
@@ -1476,10 +1478,10 @@
       <div class="foot-col">
         <h4>Patients</h4>
         <ul>
-          <li><a href="#">New patient forms</a></li>
-          <li><a href="#">Insurance & financing</a></li>
-          <li><a href="#appointment">Request appointment</a></li>
-          <li><a href="#">Patient portal</a></li>
+          <li><span class="unavailable-link" title="Destination pending practice approval">New patient forms</span></li>
+          <li><span class="unavailable-link" title="Destination pending practice approval">Insurance & financing</span></li>
+          <li><a href="#appointment">Preview request form</a></li>
+          <li><span class="unavailable-link" title="Destination pending practice approval">Patient portal</span></li>
         </ul>
       </div>
       <div class="foot-col">
@@ -1488,16 +1490,16 @@
           <li>2515 Washington Ave</li>
           <li>Houston, TX 77007</li>
           <li><a href="tel:7138020044">(713) 802-0044</a></li>
-          <li><a href="#">Email the office</a></li>
+          <li><span class="unavailable-link" title="A verified practice email address has not been provided">Email the office</span></li>
         </ul>
       </div>
     </div>
     <div class="foot-bottom">
       <div>© 2026 Washington Dental · Dr. Mauricio Tovar, D.D.S. · All rights reserved.</div>
       <div class="legal">
-        <a href="#">Privacy</a>
-        <a href="#">HIPAA Notice</a>
-        <a href="#">Accessibility</a>
+        <span class="unavailable-link" title="Destination pending practice approval">Privacy</span>
+        <span class="unavailable-link" title="Destination pending practice approval">HIPAA Notice</span>
+        <span class="unavailable-link" title="Destination pending practice approval">Accessibility</span>
       </div>
     </div>
   </div>
@@ -1535,7 +1537,7 @@
         form.reportValidity();
         return;
       }
-      // Show success message and reset form
+      // Show the preview notice; this static concept does not transmit form data.
       success.classList.add('show');
       success.scrollIntoView({ behavior: 'smooth', block: 'center' });
       form.reset();

@@ -28,7 +28,7 @@ This repo is set up to deploy to Cloudflare Pages — once connected, the live U
 - Why patients stay — bilingual care, modern tech, painless philosophy, honest scheduling
 - Three testimonials (one in Spanish to reflect the bilingual practice)
 - Insurance & payment options
-- **Appointment request form** with name, phone, preferred date, service dropdown, and language preference
+- **Appointment-request form concept** with name, phone, preferred date, service dropdown, and language preference; it is explicitly non-transmitting in this static mockup
 - Visit Us section with address, hours, click-to-call phone, and embedded Google Map
 - Final CTA and footer
 
@@ -36,7 +36,9 @@ This repo is set up to deploy to Cloudflare Pages — once connected, the live U
 
 Plain HTML, CSS, and a small bit of vanilla JavaScript for nav-scroll behavior and form handling. No build step, no dependencies — everything is in `index.html`.
 
-Fonts are loaded from Google Fonts. Images hot-link from external sources (Pexels, Decorilla, Dentec). If self-hosted assets are needed later, they would be committed into an `/images` folder.
+Fonts are loaded from Google Fonts. Images hot-link from external sources (Pexels, Decorilla, Dentec). The three current image URLs were verified reachable during the audit. If self-hosted assets are needed later, they should be committed into an `/images` folder with confirmed licenses.
+
+> **Prototype boundary:** The appointment form is intentionally presentational and does not send, store, or schedule any request. The patient-resource, portal, email, privacy, HIPAA, and accessibility destinations are visibly marked unavailable until Washington Dental supplies approved URLs and a compliant appointment workflow is implemented. Do not collect protected health information in a static form.
 
 ## Deploying to Cloudflare Pages
 
